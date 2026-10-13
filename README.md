@@ -17,7 +17,7 @@ This repository holds my personal projects, built to learn how things work under
 
 ## Projects
 
-### [Free AI Chatbot](Projects/AI-Chatbot)
+### [Free AI Chatbot](https://github.com/mj65825/ai-chatbot)
 
 A browser-based AI chatbot built from scratch in Python. It has three switchable bot personalities, conversation memory, streaming replies, a model picker, and save/load for past chats. It runs on Google's free Gemini API tier, or fully offline with a local model through Ollama.
 
@@ -26,7 +26,7 @@ A browser-based AI chatbot built from scratch in Python. It has three switchable
 - API key kept in a gitignored `.env` file, never in source
 - Offline pytest suite covering message handling, memory, error handling, and save/load
 
-[Source, tests, and full documentation](Projects/AI-Chatbot)
+[Source, tests, and full documentation](https://github.com/mj65825/ai-chatbot)
 
 ### [Vulnerability Assessment Labs](Projects/Vulnerability-Assessment-Labs)
 
