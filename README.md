@@ -19,7 +19,7 @@ This repository holds my personal projects, built to learn how things work under
 
 ### [Cooling CRM](https://github.com/mj65825/cooling-crm)
 
-A free, self-hosted CRM I built in one month for a data center cooling-liquid supplier, replacing Excel sheets and handwritten notes. It has a multi-currency deal pipeline, role-based access (Admin, Manager, Rep), TOTP two-factor sign-in, encrypted backups, an append-only audit log, privacy tools, and 152 automated tests. Built with AI-assisted development (Claude Code) using specification-driven prompts and test-first review. Not yet independently security reviewed, and not yet measured in daily use.
+A free, self-hosted CRM I built in one month as a volunteer project for a data center cooling-liquid supplier, replacing Excel sheets and handwritten notes. It has a multi-currency deal pipeline, role-based access (Admin, Manager, Rep), TOTP two-factor sign-in, encrypted backups, an append-only audit log, privacy tools, and 152 automated tests. Built with AI-assisted development (Claude Code) using specification-driven prompts and test-first review. Security-tested and self-reviewed, with no third-party review yet, and not yet measured in daily use.
 
 [Live demo (entirely fictional data)](https://mj65825.github.io/cooling-crm/)
 
