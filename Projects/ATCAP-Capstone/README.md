@@ -1,5 +1,13 @@
 # ATCAP Home Healthcare Solutions: Senior Capstone
 
+| | |
+|---|---|
+| **Type** | Team capstone, George Mason University IT program |
+| **Dates** | Aug 2025 to May 2026 |
+| **My role** | Team Lead of a five-person team |
+| **Client** | ATCAP Home Healthcare Solutions |
+| **Result** | Website uptime from about 25% to about 99.9%; website cost from $248.33 to $23.00 a month |
+
 Team project (M&T Solutions, Team 5) for the George Mason University IT capstone, completed over two semesters (Aug 2025 to May 2026). I was the team lead on a five-person team.
 
 Live site: https://www.atcaphomehealthcare.com/
@@ -63,3 +71,7 @@ As team lead I:
 ## Skills used
 
 Team leadership, stakeholder communication, business process analysis, cost and time quantification, project management, Python, web form and website platforms, security controls (HTTPS, input validation, MFA)
+
+---
+
+Part of my [cybersecurity portfolio](https://github.com/mj65825/cybersecurity-portfolio). More at [mj65825.github.io](https://mj65825.github.io).
