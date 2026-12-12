@@ -6,3 +6,20 @@ __pycache__/
 .pytest_cache/
 .gradio/
 conversations/
+
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# secrets and local data (never commit)
+.env
+.env.*
+*.pem
+*.key
+*.db
+*.sqlite*
+*.bak
